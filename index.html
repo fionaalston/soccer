@@ -325,6 +325,8 @@
   .row--result.result--w .row__d{ color:var(--sky-dim); }
   .row--result.result--l .row__d{ color:var(--muted); }
   .row--result.result--t .row__d{ color:var(--muted); }
+  /* Narrower score column so nested showcase results line up with the rest. */
+  .row--result.row--sub{ grid-template-columns:50px 1fr; }
   .row__t{ display:block; font-family:var(--body); font-weight:400; font-size:12.5px;
            letter-spacing:normal; text-transform:none; color:var(--muted); margin-top:2px; }
   .on-dark .row__t{ color:var(--muted-d); }
@@ -479,7 +481,7 @@
   <span id="fname"></span><span id="fupd"></span>
 </div></footer>
 
-<script src="profile.js?v=4"></script>
+<script src="profile.js?v=5"></script>
 <script>
 (function(){
   const P = (typeof PROFILE !== 'undefined') ? PROFILE : null; if(!P) return;
@@ -590,8 +592,10 @@
 
   const results = P.results||[];
   $('results').innerHTML = results.length
-    ? '<ul class="rows">'+results.map(r=>'<li class="row row--sched row--result result--'+esc(r.result.toLowerCase())+
-      '"><span class="row__d">'+esc(r.result)+' '+esc(r.score)+'</span><span class="row__m">'+esc(r.name)+
+    ? '<ul class="rows">'+results.map((r,i)=>'<li class="row row--sched row--result'+
+      (r.result?' result--'+esc(r.result.toLowerCase()):'')+(r.national?' row--national':'')+
+      (r.sub?' row--sub'+(results[i+1]&&results[i+1].sub?'':' row--sub-end'):'')+(results[i+1]&&results[i+1].sub&&!r.sub?' row--parent':'')+
+      '"><span class="row__d">'+(r.result?esc(r.result)+' '+esc(r.score):'')+'</span><span class="row__m">'+esc(r.name)+
       (r.detail?' <span class="soft">'+esc(r.detail)+'</span>':'')+'</span></li>').join('')+'</ul>'
     : '<p class="empty">Results posting as the season goes.</p>';
 

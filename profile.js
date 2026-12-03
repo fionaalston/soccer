@@ -157,15 +157,15 @@ const PROFILE = {
     { name: "vs. Marin FC U17 ECNL",          detail: "Oct 25, 2026", result: "W", score: "8-1" },
     { name: "vs. Cal Odyssey U17 ECNL",       detail: "Oct 31, 2026", result: "W", score: "4-2" },
     { name: "vs. MVLA U17 ECNL",              detail: "Nov 7, 2026",  result: "L", score: "1-2" },
+    { name: "ECNL Phoenix National Showcase", detail: "Nov 13-15, 2026", national: true },
+    { name: "vs. Slammers FC ECNL",           detail: "Nov 13, 2026", result: "T", score: "1-1", sub: true },
+    { name: "vs. St. Louis Scott Gallagher Navy ECNL", detail: "Nov 14, 2026", result: "W", score: "3-1", sub: true },
+    { name: "vs. Beach Futbol Club ECNL",     detail: "Nov 15, 2026", result: "L", score: "0-1", sub: true },
   ],
 
   /* ---------- SHOWCASES & EVENTS ---------- */
   events: {
     upcoming: [
-      { name: "ECNL Phoenix National Showcase",    detail: "Reach 11 Sports Complex, Phoenix, AZ", date: "Nov 13-15, 2026", national: true },
-      { name: "vs. Slammers FC ECNL",                         detail: "Field 3 · Wearing blue",  date: "Nov 13, 2026", time: "11:40 AM", sub: true, result: "T", score: "1-1" },
-      { name: "vs. St. Louis Scott Gallagher Navy ECNL",      detail: "Field 7 · Wearing black", date: "Nov 14, 2026", time: "8:00 AM", sub: true },
-      { name: "vs. Beach Futbol Club ECNL",                   detail: "Field 1 · Wearing blue",  date: "Nov 15, 2026", time: "2:00 PM", sub: true },
       { name: "vs. Placer United U17 ECNL",     detail: "Placer Valley Soccer Complex, Roseville, CA", date: "Mar 20, 2027",   time: "3:45 PM" },
       { name: "vs. Mustang SC U17 ECNL",        detail: "De Anza College, Cupertino, CA",              date: "Mar 21, 2027",   time: "TBD" },
       { name: "ECNL Phoenix National Showcase",    detail: "Reach 11 Sports Complex, Phoenix, AZ", date: "Apr 2-4, 2027", time: "TBD", national: true },
@@ -186,7 +186,7 @@ const PROFILE = {
       nationalShowcases: [
         { name: "ECNL Playoffs",           detail: "North American Cup", date: "2026, 2025" },
         { name: "ECNL Showcase",           detail: "North Carolina", date: "May 2026, 2025" },
-        { name: "ECNL Showcase",           detail: "Phoenix",        date: "Mar 2026, Nov 2025, Apr 2025" },
+        { name: "ECNL Showcase",           detail: "Phoenix",        date: "Nov 2026, Mar 2026, Nov 2025, Apr 2025" },
         { name: "ECNL Showcase",           detail: "San Diego",      date: "Oct 2024" },
       ],
       otherShowcases: [
@@ -199,6 +199,9 @@ const PROFILE = {
 
   /* ---------- ARTICLES ---------- */
   articles: [
+    { year: "2026", title: "Selected among Best of the U17s at ECNL Phoenix",
+      source: "TopDrawerSoccer",
+      url: "https://www.topdrawersoccer.com/club-soccer-articles/ecnl-girls-az:-best-of-the-u17s_aid56648" },
     { year: "2026", title: "ECNL Girls Northern Cal Players to Watch",
       source: "TopDrawerSoccer",
       url: "https://www.topdrawersoccer.com/club-soccer-articles/ecnl-girls-northern-cal-players-to-watch_aid56298" },

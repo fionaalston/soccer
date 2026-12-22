@@ -50,7 +50,7 @@ const PROFILE = {
     { label: "Primary Foot", value: "Left" },
     { label: "Club",      value: "De Anza Force 10G ECNL" },
     { label: "GPA",       value: "4.08" },
-    { label: "ACT Score", value: "34" },
+    { label: "ACT Score", value: "35" },
   ],
 
   /* ---------- HIGHLIGHTS ----------
@@ -89,7 +89,7 @@ const PROFILE = {
     address:    "",
     classYear:  "Class of 2028 (Junior)",
     gpa:        "4.08",
-    act:        "34",
+    act:        "35",
     courses: [
       "Honors Pre-Calculus/Calculus",
       "Honors Advanced Topics in Biology + Lab",
